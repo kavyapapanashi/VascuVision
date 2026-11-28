@@ -1,0 +1,146 @@
+{
+  "split": {
+    "total_rows": 68470,
+    "train_rows": 54776,
+    "test_rows": 13694,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  },
+  "model_a": {
+    "feature_count": 14,
+    "features": [
+      "age_years",
+      "gender",
+      "height",
+      "weight",
+      "bmi",
+      "systolic_bp",
+      "diastolic_bp",
+      "pulse_pressure",
+      "map",
+      "cholesterol",
+      "glucose",
+      "smoke",
+      "alco",
+      "active"
+    ],
+    "continuous_features": [
+      "age_years",
+      "height",
+      "weight",
+      "bmi",
+      "systolic_bp",
+      "diastolic_bp",
+      "pulse_pressure",
+      "map"
+    ],
+    "models": {
+      "logistic_regression": {
+        "accuracy": 0.7236,
+        "precision": 0.7487,
+        "recall": 0.6646,
+        "f1_score": 0.7041,
+        "roc_auc": 0.7908,
+        "false_negatives": 2273
+      },
+      "random_forest": {
+        "accuracy": 0.7141,
+        "precision": 0.7143,
+        "recall": 0.7037,
+        "f1_score": 0.709,
+        "roc_auc": 0.7684,
+        "false_negatives": 2008
+      },
+      "xgboost": {
+        "accuracy": 0.7357,
+        "precision": 0.7534,
+        "recall": 0.6928,
+        "f1_score": 0.7218,
+        "roc_auc": 0.7955,
+        "false_negatives": 2082
+      },
+      "soft_voting_ensemble": {
+        "accuracy": 0.7328,
+        "precision": 0.748,
+        "recall": 0.6938,
+        "f1_score": 0.7199,
+        "roc_auc": 0.7962,
+        "false_negatives": 2075
+      }
+    }
+  },
+  "model_b": {
+    "feature_count": 23,
+    "model_type": "XGBClassifier",
+    "metrics": {
+      "accuracy": 0.9,
+      "precision": 0.8995,
+      "recall": 0.8982,
+      "f1_score": 0.8988,
+      "roc_auc": 0.965,
+      "false_negatives": 690
+    }
+  },
+  "feature_names": [
+    "age_years",
+    "gender",
+    "height",
+    "weight",
+    "bmi",
+    "systolic_bp",
+    "diastolic_bp",
+    "pulse_pressure",
+    "map",
+    "cholesterol",
+    "glucose",
+    "smoke",
+    "alco",
+    "active",
+    "heart_rate",
+    "shortness_of_breath",
+    "chronic_fatigue",
+    "dizziness",
+    "family_history",
+    "chest_pain_0",
+    "chest_pain_1",
+    "chest_pain_2",
+    "chest_pain_3"
+  ],
+  "continuous_features": [
+    "age_years",
+    "height",
+    "weight",
+    "bmi",
+    "systolic_bp",
+    "diastolic_bp",
+    "pulse_pressure",
+    "map",
+    "heart_rate"
+  ],
+  "feature_importances": {
+    "chest_pain_0": 0.384851,
+    "heart_rate": 0.198318,
+    "shortness_of_breath": 0.054556,
+    "chest_pain_1": 0.040622,
+    "chronic_fatigue": 0.040521,
+    "dizziness": 0.039951,
+    "family_history": 0.039685,
+    "chest_pain_3": 0.039647,
+    "chest_pain_2": 0.028564,
+    "systolic_bp": 0.024808,
+    "smoke": 0.018237,
+    "active": 0.016089,
+    "bmi": 0.010709,
+    "cholesterol": 0.008963,
+    "map": 0.008147,
+    "age_years": 0.007241,
+    "glucose": 0.006643,
+    "alco": 0.006589,
+    "pulse_pressure": 0.006277,
+    "weight": 0.005342,
+    "diastolic_bp": 0.005061,
+    "height": 0.004612,
+    "gender": 0.004568
+  }
+}

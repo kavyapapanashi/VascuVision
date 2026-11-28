@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+models/cardio_ensemble.joblib
